@@ -1,0 +1,4 @@
+/gitea
+/runner
+/postgres
+.env
